@@ -208,6 +208,7 @@ Languages: English (professional), Hindi, Gujarati, Marathi.
 ## CVs
 
 Three role-specific CVs, each one page (academic CV, two pages):
+- Applied AI (default): https://aakash2410.github.io/assets/resume/Aakash_Sangani_Applied_AI.pdf
 - Research / academic: https://aakash2410.github.io/assets/resume/Aakash_Sangani_Research.pdf
 - Data science: https://aakash2410.github.io/assets/resume/Aakash_Sangani_DataScience.pdf
 - Product and strategy: https://aakash2410.github.io/assets/resume/Aakash_Sangani_Product_Strategy.pdf

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aakash Sangani · Applied AI</title>
+<link rel="stylesheet" href="resume.css">
+</head>
+<body>
+
+<h1 class="name">Aakash Sangani</h1>
+<p class="title">Applied AI &amp; ML Systems Engineer · Edge Inference, RAG and Agentic Governance</p>
+<p class="contact">Mumbai, India <span>·</span> aakash.sangani2410@gmail.com <span>·</span> linkedin.com/in/aakash-sangani-3149a11a7 <span>·</span> github.com/aakash2410 <span>·</span> aakash2410.github.io</p>
+
+<h2>Summary</h2>
+<p class="summary">Applied AI engineer and data scientist, 3+ years building and evaluating production ML, edge-inference and agentic LLM systems across public digital infrastructure, Fortune 100 analytics and fintech. Sole author of a system paper on Bayesian inverse-RL agent auditing (Inverse-Objective Regulator, draft) and of rag-compliance-auditor, a compliance MCP server published on PyPI. Cut latency to first audio from ~8s to 2–3s on a device shipping across 22 Indic languages.</p>
+
+<h2>Technical Skills</h2>
+<p class="kv"><b>ML and agentic LLM systems:</b> RAG architectures, agentic AI, LLM evaluation and red-teaming, Model Context Protocol (MCP) servers, Bayesian inverse RL, causal and econometric inference (Heckman selection), LSTM, XGBoost, SHAP, IBM AIF360, scikit-learn, TensorFlow</p>
+<p class="kv"><b>Edge and inference engineering:</b> INT8 quantisation, ONNX Runtime, parallel batched inference, sentence-transformers, vector search, multilingual ASR / MT / TTS pipelines</p>
+<p class="kv"><b>Data and infrastructure:</b> Python, SQL, FastAPI, pandas, NumPy, PostgreSQL, Redis, Apache Spark, A/B experimentation, AWS, Docker, Ansible, CI/CD gates, SARIF</p>
+<p class="kv"><b>AI governance and security:</b> EU AI Act, NIST AI RMF, ISO 42001, GDPR / India DPDP Act, HIPAA, OWASP ASI, MITRE ATLAS, RS256 cryptographic auditing</p>
+
+<h2>Experience</h2>
+
+<div class="entry">
+  <div class="row"><span class="role">Applied AI Systems and Governance Consultant</span><span class="meta">Feb 2026 – present</span></div>
+  <div class="sub"><span class="org">Kalpa Impact</span><span>Mumbai</span></div>
+  <ul>
+    <li><b>Edge inference pipeline.</b> Restructured inference into parallel batched streams on <i>Suno Sutra</i>, the open-source offline AI device from Digital India Bhashini (MeitY) and Current AI, and owned the benchmarking governing its tradeoffs. Alongside the team's INT8 conversion through ONNX, peak memory fell 40% and latency to first audio went from ~8s to 2–3s across 22 Indic languages.</li>
+    <li><b>Grounded offline retrieval engine.</b> Architected and packaged <i>The Specialist</i>, a hallucination-resistant retrieval module for that hardware using multilingual-e5-small embeddings with a deterministic TF-IDF fallback, dual refusal gates, and a source citation enforced on every generated response.</li>
+    <li><b>Benchmarking and national governance.</b> Built the quantitative ML evaluation framework, jury rubric and scoring thresholds for the ₹80 lakh VYOMA Innovation Challenge (Bhashini × Current AI × Kalpa Impact). Verified edge-AI architecture claims submitted to the Gates Foundation, and wrote a section of <i>AGI Governance</i> on AI incident-reporting mechanisms with the Office of the Principal Scientific Adviser.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="row"><span class="role">Business Technology Solutions Senior Associate</span><span class="meta">Sep 2023 – Jan 2026</span></div>
+  <div class="sub"><span class="org">ZS Associates</span><span>Pune · promoted from Associate</span></div>
+  <ul>
+    <li><b>Agentic NL-to-SQL analytics product.</b> Architected and launched an agentic AI analytics platform for natural-language querying of commercial sales-performance metrics: semantic schema routing, deterministic SQL validation guardrails, self-correction loops to eliminate query hallucinations.</li>
+    <li><b>Algorithmic sales and incentive optimisation.</b> Owned end-to-end product logic, automated Python and SQL data pipelines, and fuzzy-logic sales strategy optimisation models governing incentive compensation for a Fortune 100 pharmaceutical client at 100% production accuracy.</li>
+    <li><b>Technical leadership.</b> Ranked in the top 1% of performers firm-wide, fast-tracked to Senior Associate in 9 months, and led a 4-person engineering and analytics pod across system deployment and stakeholder delivery.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="row"><span class="role">Product Analyst Intern</span><span class="meta">Jul 2022 – Feb 2023</span></div>
+  <div class="sub"><span class="org">Bright Money</span><span>Bangalore</span></div>
+  <ul>
+    <li><b>Experimentation infrastructure.</b> Engineered end-to-end A/B testing infrastructure and production SQL analytics pipelines, then designed and launched a data-driven referral engine that saved the company $120K in customer-acquisition cost over 5 months.</li>
+  </ul>
+</div>
+
+<h2>Open-Source Projects and Research</h2>
+
+<div class="entry">
+  <div class="row"><span class="role">Inverse-Objective Regulator</span><span class="repo">github.com/aakash2410/Inverse-Objective-Regulator</span></div>
+  <ul class="tight">
+    <li><b>Bayesian IRL agent auditor.</b> Black-box auditor inferring a deployed agent's revealed utility function from tool-call trajectories, scoring divergence from its declared purpose and emitting JSON and SARIF reports mapped to the EU AI Act, OWASP ASI, MITRE ATLAS and NIST AI RMF.</li>
+    <li><b>8-agent failure benchmark.</b> Open benchmark of agentic failure modes. A deterministic cross-encoder critic recovered planted objective divergence on 6 of 8 agents (mean r = 0.55), reproducibly and at zero API cost, against a frontier LLM-as-judge baseline spanning 0.08 to 0.43. Sole author of the paper draft, not yet posted to a preprint server.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="row"><span class="role">rag-compliance-auditor (PyPI)</span><span class="repo">github.com/aakash2410/MCP_RAG_Compliance</span></div>
+  <ul class="tight">
+    <li><b>Cryptographic MCP compliance server.</b> Sole-authored Python package published on PyPI. Asynchronous MCP server certifying enterprise RAG pipelines against the EU AI Act, GDPR/DPDP, HIPAA, SEBI/RBI and NIST AI RMF across 7 evaluation dimensions: 8 MCP tools, RS256-signed certificates, automated CI/CD gate integration through SARIF.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="row"><span class="role">any-llm (mozilla.ai)</span><span class="repo">github.com/mozilla-ai/any-llm</span></div>
+  <ul class="tight">
+    <li><b>Merged contributor.</b> Patch accepted into mozilla.ai's unified interface for LLM providers, isolating provider unit tests from the developer's environment so a clean checkout stops failing on exported base URLs. A second patch, paging the Anthropic provider's model listing, is open.</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="row"><span class="role">Fairness auditing and DPDP privacy middleware</span><span class="repo">github.com/aakash2410/CreditAudit-India</span></div>
+  <ul class="tight">
+    <li><b>Econometric and PII systems.</b> Built <i>CreditAudit-India</i>, evaluating algorithmic credit fairness on India's NSSO 77th Round survey data with a two-stage Heckman framework, IBM AIF360 adversarial debiasing and SHAP explainability. Also <i>PrivacySutra</i>, B2B middleware for DPDP-compliant Indian PII de-identification across Aadhaar, PAN and UPI using deterministic synthetic tokens and k-anonymity remediation.</li>
+  </ul>
+</div>
+
+<h2>Education and Publications</h2>
+<p class="kv"><b>B.Tech, Information Technology</b>, Dwarkadas J. Sanghvi College of Engineering, University of Mumbai, 2019–2023. CGPA 8.90 / 10, 100% merit tuition-fee waiver scholarship.</p>
+<p class="kv"><b>Book chapter:</b> Sangani, A., Doshi, P., &amp; Sawant, V. "Unusual Social Media Behavior Detection Using Distributed Data Stream Mining," Auerbach Publications (CRC Press), 2022–23. Hoeffding-tree stream mining on Apache Spark with automated concept-drift handling.</p>
+
+</body>
+</html>

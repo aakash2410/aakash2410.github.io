@@ -7,7 +7,7 @@
     product:  "Plate P \u00b7 pink",
   };
   const CVS = {
-    all:      { href: "assets/resume/Aakash_Sangani_Research.pdf",         label: "Download CV" },
+    all:      { href: "assets/resume/Aakash_Sangani_Applied_AI.pdf",       label: "Download CV" },
     research: { href: "assets/resume/Aakash_Sangani_Research.pdf",         label: "Academic CV" },
     data:     { href: "assets/resume/Aakash_Sangani_DataScience.pdf",      label: "Data science CV" },
     product:  { href: "assets/resume/Aakash_Sangani_Product_Strategy.pdf", label: "Product & strategy CV" },
