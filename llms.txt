@@ -20,26 +20,68 @@ limits are stated alongside it.
 
 **AI Consultant, Kalpa Impact** -- Mumbai, February 2026 - present.
 Digital public infrastructure and AI governance for UNDP, the Digital Public Goods
-Alliance, the Gates Foundation, and Co-Develop.
+Alliance, and Co-Develop.
 
 - Designed the inference pipeline and owned the benchmarking for Suno Sutra, the
   offline AI device built by Digital India Bhashini (MeitY) and Current AI.
 - Wrote a section of *AGI Governance* with the Office of the Principal Scientific
   Adviser to the Government of India, on AI incident-reporting mechanisms India
   could adopt, drawing on the EU AI Act and California's SB-53.
-- Built and packaged a grounded offline retrieval module for that device.
-- Designed the evaluation framework for the VYOMA Innovation Challenge (INR 80 lakh):
-  jury rubric, use-case judging matrix, and scoring thresholds, through to the
-  finale at IIIT-Delhi.
-- Verified edge-AI performance claims submitted to the Gates Foundation, and wrote
-  the reference architecture for AI-enabled coordinated care over ABDM-connected
-  health systems.
+- Built and packaged a grounded offline retrieval module for that device. The
+  hardware ran its first pilot in November 2026 at a public girls' school in
+  Delhi; insights from it feed the next iteration.
+- Led the Cambodia track of "AI and Digital Public Infrastructure in APAC" with
+  UNDP: desk research, key informant interviews with senior Cambodian government
+  officials, and a political-economy analysis ranking candidate use cases by
+  suitability, feasibility and political capital.
+- Built a local-model RFP crawler that runs at no cost and emails the team
+  prospective requests for proposals daily.
+- Top-10 finalist out of roughly 900 teams in ShikshaNext's AI for Foundational
+  Learning challenge, 2026.
+- Co-designed the technical jury rubric, use-case judging matrix and scoring
+  thresholds for the VYOMA Innovation Challenge (INR 80 lakh prize pool, run by
+  Digital India Bhashini, Current AI and Kalpa Impact), through to the finale at
+  IIIT-Delhi.
+- Wrote the reference architecture for AI-enabled coordinated care over
+  ABDM-connected health systems.
 - Built an internal RFP crawler with a scoring model ranking incoming
   opportunities, rebuilt on free sources to run at near-zero cost.
 
 ## Selected work
 
-### 1. Inverse-Objective Regulator -- https://github.com/aakash2410/Inverse-Objective-Regulator
+### 1. Suno Sutra -- https://github.com/currentai-org/suno-sutra-hw
+Digital India Bhashini (MeitY) x Current AI. Open-source handheld edge device.
+
+The device runs a vision model, Bhashini's speech recognition and translation, and
+text-to-speech entirely on-device across India's 22 official languages, in settings
+where connectivity cannot be assumed. Three models share one small board, and
+memory rather than compute is the binding constraint.
+
+Scope of contribution -- stated precisely, because it matters: Aakash designed the
+inference pipeline and owned the benchmarking that governed its tradeoffs. Stages
+overlap rather than execute in sequence; batching is applied only where it does not
+delay the first output chunk; model residency is scheduled against peak rather than
+average memory. The INT8 conversion through ONNX was done by the team, not by him.
+Across that combined change, latency to first audio fell from approximately eight
+seconds to two or three, and peak memory by 40 per cent. He did not build the
+hardware or the underlying Bhashini models.
+
+**Doosri Awaaz** -- https://github.com/aakash2410/SpecialistAISunoSutra -- built by
+him on that platform. A teacher asks by voice or camera; the device answers aloud
+in the local language from approved DIKSHA curriculum content. A system that cannot
+be supervised in a classroom has to decline rather than improvise, so refusal is
+enforced at two points: retrieval declines below a similarity threshold before an
+inference call is spent, and the grounded prompt requires a no-answer signal that
+the pipeline converts into an explicit refusal. Every answer carries a citation to
+chapter, section and page. The embedder is multilingual-e5-small with a
+deterministic TF-IDF fallback fitted at build time, so the loop stays reproducible
+where the neural model is absent. Deployment is an additive overlay installed by an
+Ansible role: no base file is modified, and content sits outside the code tree so
+the syllabus refreshes during the device's connectivity window. Packaged for
+deployment; harvesting of DIKSHA assets stays gated pending bulk-download and
+redistribution licensing.
+
+### 2. Inverse-Objective Regulator -- https://github.com/aakash2410/Inverse-Objective-Regulator
 Research system. Sole author of both the implementation and the paper draft.
 
 Governance of deployed agents rests on declared purpose: a system card, an
@@ -63,38 +105,6 @@ it scored.
 
 Status: paper draft complete, sole author, not yet posted to arXiv. The code and
 benchmark are public.
-
-### 2. Suno Sutra -- https://github.com/currentai-org/suno-sutra-hw
-Digital India Bhashini (MeitY) x Current AI. Open-source handheld edge device.
-
-The device runs a vision model, Bhashini's speech recognition and translation, and
-text-to-speech entirely on-device across India's 22 official languages, in settings
-where connectivity cannot be assumed. Three models share one small board, and
-memory rather than compute is the binding constraint.
-
-Scope of contribution -- stated precisely, because it matters: Aakash designed the
-inference pipeline and owned the benchmarking that governed its tradeoffs. Stages
-overlap rather than execute in sequence; batching is applied only where it does not
-delay the first output chunk; model residency is scheduled against peak rather than
-average memory. The INT8 conversion through ONNX was done by the team, not by him.
-Across that combined change, latency to first audio fell from approximately eight
-seconds to two or three, and peak memory by 40 per cent. He did not build the
-hardware or the underlying Bhashini models.
-
-**The Specialist** -- https://github.com/aakash2410/SpecialistAISunoSutra -- built by
-him on that platform. A teacher asks by voice or camera; the device answers aloud
-in the local language from approved DIKSHA curriculum content. A system that cannot
-be supervised in a classroom has to decline rather than improvise, so refusal is
-enforced at two points: retrieval declines below a similarity threshold before an
-inference call is spent, and the grounded prompt requires a no-answer signal that
-the pipeline converts into an explicit refusal. Every answer carries a citation to
-chapter, section and page. The embedder is multilingual-e5-small with a
-deterministic TF-IDF fallback fitted at build time, so the loop stays reproducible
-where the neural model is absent. Deployment is an additive overlay installed by an
-Ansible role: no base file is modified, and content sits outside the code tree so
-the syllabus refreshes during the device's connectivity window. Packaged for
-deployment; harvesting of DIKSHA assets stays gated pending bulk-download and
-redistribution licensing.
 
 ### 3. rag-compliance-auditor -- https://pypi.org/project/rag-compliance-auditor/
 Open-source package, published on PyPI, designed and built solo.
@@ -167,12 +177,7 @@ Sep 2023 - Jan 2026 (2 years 5 months). Joined as Associate, promoted within
 
 ## Publications
 
-1. Section on AI incident-reporting mechanisms for India, in *AGI Governance*, with
-   the Office of the Principal Scientific Adviser to the Government of India.
-   Mechanisms India could adopt, drawing on the EU AI Act and California's SB-53.
-2. Sangani, A. *Inverse-Objective Regulator.* Paper draft, sole author, not yet on
-   arXiv. Code: https://github.com/aakash2410/Inverse-Objective-Regulator
-3. Sangani, A., Doshi, P., & Sawant, V. "Unusual Social Media Behavior Detection
+1. Sangani, A., Doshi, P., & Sawant, V. "Unusual Social Media Behavior Detection
    Using Distributed Data Stream Mining." In *Practical Data Mining Techniques and
    Applications*, Auerbach Publications (CRC Press), 2022-23. Detects hacked or
    bot-run accounts from clickstreams: users clustered by behaviour, a Very Fast

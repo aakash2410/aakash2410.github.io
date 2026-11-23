@@ -2,13 +2,18 @@
 
 Personal portfolio of Aakash Sangani: AI governance research, data science, and AI product work.
 
-The page is printed as a three-plate job. Each reader is an ink plate: **Researcher** (yellow), **Data scientist** (blue), **Product & strategy** (pink). "Anyone" prints all three slightly out of register, so the name fringes in colour. Picking a reader brings that plate into register, fades the other two, inks the phrases that matter to them, adds their notes in the margin, reorders the selected work (renumbering sections, figures, and index references to match), and switches the CV download. Each reading has its own link:
-
-- https://aakash2410.github.io/?lens=research
-- https://aakash2410.github.io/?lens=data
-- https://aakash2410.github.io/?lens=product
+The page is set as a poster: Archivo pushed to its widest and heaviest for the
+name and the work titles, hard rules between sections, and the measured result
+of each project set as display type in the right-hand column. One column of
+prose, one column of evidence.
 
 Plain HTML, CSS, and JavaScript. No build step.
+
+An earlier version carried a "lens" mechanism: four reader modes that
+highlighted phrases, swapped margin notes and reordered the work. It was
+removed in November 2026. It asked a visitor to configure the page before
+reading it, which nobody does, and it accounted for most of the CSS and nearly
+all of the JavaScript.
 
 ## House style
 
@@ -18,15 +23,12 @@ The work section is written in an analytic register: name the conventional frami
 
 ## Editing
 
-- **Highlights:** wrap a phrase in `<mark data-for="research data">…</mark>`. It is highlighted only for the readers listed.
-- **Margin notes and reader-specific text:** any element with `data-for="…"` shows only for those readers (`all` is the default "Anyone" view).
-- **Order of work:** the `data-rank-*` attributes on each entry in section 2. Numbers, `Fig.` labels, and index references update automatically.
-- **Index references:** `<a class="ref" href="#ior" data-ref="ior">2.1</a>` points at an element's `id`; the number is filled in for you.
-- **Figures:** each plot row places marks on a 0–1 scale with `--x` (a point) or `--a`/`--b` (a range).
-- **CVs:** `assets/resume/`, mapped to readers in `script.js`.
-- **Plates:** the three inks (`--y`, `--b`, `--p`), the paper and the key ink are tokens at the top of `styles.css`. Each reader's registration offset is set on the `body[data-lens="..."]` rules just below them.
-- **Overprint:** plates blend with `mix-blend-mode: multiply` on paper (`--blend`). The page always loads on paper, whatever the system colour scheme; dark is opt-in from the toggle in the bar, and uses flat opaque inks (`--blend: normal`), because screen-blending three plates turns them white. Text sitting on a plate is forced dark with `--mk-ink`.
-- **Type:** Archivo (variable width and weight) and DM Mono, set as `--sans` and `--mono`.
+- **A work entry:** an `.item` with three children — the number (`.no`), the prose, and `.big` holding the headline figure and its caption. Leave `.big` empty when there is no number worth setting large.
+- **Figures:** each plot row places marks on a 0–1 scale with `--x` (a point) or `--a`/`--b` (a range). `.thresh` draws the dashed reference line.
+- **Experience and education:** `.ex`, a two-column row of tenure and detail. `<em data-since="2026-02">` fills in its own "9 mo" at load.
+- **CVs:** `assets/resume/`. The bar and the hero link the Applied AI CV; all four are listed under Correspondence.
+- **Colour:** paper, ink, red and blue are tokens at the top of `styles.css`, redefined once for dark mode under both `prefers-color-scheme` and `[data-theme="dark"]`. Red carries emphasis, blue carries a second measurement so two figures in view never read as the same claim.
+- **Type:** Archivo (variable width and weight) and DM Mono, set as `--sans` and `--mono`. The poster headings use `font-variation-settings: "wdth" 118, "wght" 860`, so the Google Fonts URL has to request the 300..900 weight range.
 
 ## After changing CSS or JS
 
@@ -49,8 +51,9 @@ Three files exist so that a crawler, a search index or an LLM assessing the
 profile gets the whole picture in one fetch, rather than whatever the default
 reading view happens to show:
 
-- `llms.txt` is a complete plain-text version of the portfolio, including the
-  material that the lens mechanism hides in any single view. Kept pure ASCII so
+- `llms.txt` is a complete plain-text version of the portfolio, and deliberately
+  a fuller record than the page: it keeps detail the poster layout leaves out,
+  such as the selected coursework. Kept pure ASCII so
   that it survives a server which serves `text/plain` without a charset. Update it
   whenever the content of `index.html` changes; it is the file an automated reader
   is most likely to quote.
@@ -92,9 +95,9 @@ Publish a piece like this:
 4. Add the post to `sitemap.xml`, and mention it under `## Writing` in
    `llms.txt`.
 
-The writing pages share `styles.css` but not `script.js`. That script assumes
-the portfolio's lens machinery and throws without it. They load `writing/writing.js`
-instead, which handles only the theme toggle and the colophon year.
+The writing pages share `styles.css` but load `writing/writing.js` rather than
+the root `script.js`. Both handle the theme toggle and the colophon year; the
+root script additionally fills in the tenure on the current role.
 
 ## Analytics
 

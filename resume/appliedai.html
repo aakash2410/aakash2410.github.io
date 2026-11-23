@@ -12,7 +12,7 @@
 <p class="contact">Mumbai, India <span>·</span> aakash.sangani2410@gmail.com <span>·</span> linkedin.com/in/aakash-sangani-3149a11a7 <span>·</span> github.com/aakash2410 <span>·</span> aakash2410.github.io</p>
 
 <h2>Summary</h2>
-<p class="summary">Applied AI engineer and data scientist, 3+ years building and evaluating production ML, edge-inference and agentic LLM systems across public digital infrastructure, Fortune 100 analytics and fintech. Sole author of a system paper on Bayesian inverse-RL agent auditing (Inverse-Objective Regulator, draft) and of rag-compliance-auditor, a compliance MCP server published on PyPI. Cut latency to first audio from ~8s to 2–3s on a device shipping across 22 Indic languages.</p>
+<p class="summary">Applied AI engineer, 3+ years building and evaluating production ML, edge inference, agentic LLM systems across public digital infrastructure, Fortune 100 analytics, fintech. Wrote rag-compliance-auditor, a compliance MCP server on PyPI. Cut latency to first audio from ~8s to 2–3s on a device shipping across 22 Indic languages.</p>
 
 <h2>Technical Skills</h2>
 <p class="kv"><b>ML and agentic LLM systems:</b> RAG architectures, agentic AI, LLM evaluation and red-teaming, Model Context Protocol (MCP) servers, Bayesian inverse RL, causal and econometric inference (Heckman selection), LSTM, XGBoost, SHAP, IBM AIF360, scikit-learn, TensorFlow</p>
@@ -26,9 +26,9 @@
   <div class="row"><span class="role">Applied AI Systems and Governance Consultant</span><span class="meta">Feb 2026 – present</span></div>
   <div class="sub"><span class="org">Kalpa Impact</span><span>Mumbai</span></div>
   <ul>
-    <li><b>Edge inference pipeline.</b> Restructured inference into parallel batched streams on <i>Suno Sutra</i>, the open-source offline AI device from Digital India Bhashini (MeitY) and Current AI, and owned the benchmarking governing its tradeoffs. Alongside the team's INT8 conversion through ONNX, peak memory fell 40% and latency to first audio went from ~8s to 2–3s across 22 Indic languages.</li>
-    <li><b>Grounded offline retrieval engine.</b> Architected and packaged <i>The Specialist</i>, a hallucination-resistant retrieval module for that hardware using multilingual-e5-small embeddings with a deterministic TF-IDF fallback, dual refusal gates, and a source citation enforced on every generated response.</li>
-    <li><b>Benchmarking and national governance.</b> Built the quantitative ML evaluation framework, jury rubric and scoring thresholds for the ₹80 lakh VYOMA Innovation Challenge (Bhashini × Current AI × Kalpa Impact). Verified edge-AI architecture claims submitted to the Gates Foundation, and wrote a section of <i>AGI Governance</i> on AI incident-reporting mechanisms with the Office of the Principal Scientific Adviser.</li>
+    <li><b>Edge inference pipeline.</b> Restructured inference into parallel batched streams on <i>Suno Sutra</i>, the open-source offline AI device from Digital India Bhashini (MeitY) and Current AI, and owned the benchmarking behind its tradeoffs. Peak memory fell 40%. Latency to first audio went from ~8s to 2–3s across 22 Indic languages, alongside the team's INT8 conversion through ONNX.</li>
+    <li><b>Grounded offline retrieval.</b> Built <i>Doosri Awaaz</i> for that hardware: multilingual-e5-small embeddings with a deterministic TF-IDF fallback, two refusal gates, a citation on every response.</li>
+    <li><b>Benchmarking and governance.</b> Co-designed the technical jury rubric and scoring thresholds for the ₹80 lakh VYOMA Innovation Challenge (Bhashini × Current AI × Kalpa Impact). Wrote a section of <i>AGI Governance</i> on AI incident reporting with the Office of the Principal Scientific Adviser.</li>
   </ul>
 </div>
 
@@ -36,9 +36,9 @@
   <div class="row"><span class="role">Business Technology Solutions Senior Associate</span><span class="meta">Sep 2023 – Jan 2026</span></div>
   <div class="sub"><span class="org">ZS Associates</span><span>Pune · promoted from Associate</span></div>
   <ul>
-    <li><b>Agentic NL-to-SQL analytics product.</b> Architected and launched an agentic AI analytics platform for natural-language querying of commercial sales-performance metrics: semantic schema routing, deterministic SQL validation guardrails, self-correction loops to eliminate query hallucinations.</li>
-    <li><b>Algorithmic sales and incentive optimisation.</b> Owned end-to-end product logic, automated Python and SQL data pipelines, and fuzzy-logic sales strategy optimisation models governing incentive compensation for a Fortune 100 pharmaceutical client at 100% production accuracy.</li>
-    <li><b>Technical leadership.</b> Ranked in the top 1% of performers firm-wide, fast-tracked to Senior Associate in 9 months, and led a 4-person engineering and analytics pod across system deployment and stakeholder delivery.</li>
+    <li><b>Agentic NL-to-SQL analytics.</b> Launched an agentic analytics platform for natural-language querying of commercial sales metrics, replacing conventional sales-intelligence reporting: semantic schema routing, deterministic SQL validation, self-correction loops against query hallucinations.</li>
+    <li><b>Incentive optimisation at scale.</b> Owned the product logic behind incentive compensation for a Fortune 100 pharmaceutical client: a sales force of <b>500–800+ representatives</b>, an incentive pool of roughly <b>$20M</b>. The brief was cost optimisation, maximising revenue per dollar paid out while keeping the plan defensible to the representatives it paid. Ran at 100% production accuracy on automated Python and SQL pipelines with fuzzy-logic optimisation models.</li>
+    <li><b>Leading the pod.</b> Led a 4-person engineering and analytics pod through deployment and stakeholder delivery. Top 1% firm-wide. Promoted to Senior Associate in 9 months.</li>
   </ul>
 </div>
 
@@ -46,7 +46,7 @@
   <div class="row"><span class="role">Product Analyst Intern</span><span class="meta">Jul 2022 – Feb 2023</span></div>
   <div class="sub"><span class="org">Bright Money</span><span>Bangalore</span></div>
   <ul>
-    <li><b>Experimentation infrastructure.</b> Engineered end-to-end A/B testing infrastructure and production SQL analytics pipelines, then designed and launched a data-driven referral engine that saved the company $120K in customer-acquisition cost over 5 months.</li>
+    <li><b>Experimentation infrastructure.</b> Built the A/B testing infrastructure and production SQL analytics pipelines, then launched a referral engine that saved the company $120K in customer-acquisition cost over 5 months.</li>
   </ul>
 </div>
 
@@ -56,14 +56,14 @@
   <div class="row"><span class="role">Inverse-Objective Regulator</span><span class="repo">github.com/aakash2410/Inverse-Objective-Regulator</span></div>
   <ul class="tight">
     <li><b>Bayesian IRL agent auditor.</b> Black-box auditor inferring a deployed agent's revealed utility function from tool-call trajectories, scoring divergence from its declared purpose and emitting JSON and SARIF reports mapped to the EU AI Act, OWASP ASI, MITRE ATLAS and NIST AI RMF.</li>
-    <li><b>8-agent failure benchmark.</b> Open benchmark of agentic failure modes. A deterministic cross-encoder critic recovered planted objective divergence on 6 of 8 agents (mean r = 0.55), reproducibly and at zero API cost, against a frontier LLM-as-judge baseline spanning 0.08 to 0.43. Sole author of the paper draft, not yet posted to a preprint server.</li>
+    <li><b>8-agent failure benchmark.</b> Open benchmark of agentic failure modes. A deterministic cross-encoder critic recovered planted objective divergence on 6 of 8 agents (mean r = 0.55), reproducibly, at zero API cost, against a frontier LLM-as-judge baseline spanning 0.08 to 0.43. Sole author of the paper draft, not yet posted to a preprint server.</li>
   </ul>
 </div>
 
 <div class="entry">
   <div class="row"><span class="role">rag-compliance-auditor (PyPI)</span><span class="repo">github.com/aakash2410/MCP_RAG_Compliance</span></div>
   <ul class="tight">
-    <li><b>Cryptographic MCP compliance server.</b> Sole-authored Python package published on PyPI. Asynchronous MCP server certifying enterprise RAG pipelines against the EU AI Act, GDPR/DPDP, HIPAA, SEBI/RBI and NIST AI RMF across 7 evaluation dimensions: 8 MCP tools, RS256-signed certificates, automated CI/CD gate integration through SARIF.</li>
+    <li><b>Cryptographic MCP compliance server.</b> Sole-authored Python package on PyPI. Asynchronous MCP server certifying enterprise RAG pipelines against the EU AI Act, GDPR/DPDP, HIPAA, SEBI/RBI, NIST AI RMF across 7 evaluation dimensions: 8 MCP tools, RS256-signed certificates, a CI/CD gate through SARIF.</li>
   </ul>
 </div>
 
@@ -77,7 +77,7 @@
 <div class="entry">
   <div class="row"><span class="role">Fairness auditing and DPDP privacy middleware</span><span class="repo">github.com/aakash2410/CreditAudit-India</span></div>
   <ul class="tight">
-    <li><b>Econometric and PII systems.</b> Built <i>CreditAudit-India</i>, evaluating algorithmic credit fairness on India's NSSO 77th Round survey data with a two-stage Heckman framework, IBM AIF360 adversarial debiasing and SHAP explainability. Also <i>PrivacySutra</i>, B2B middleware for DPDP-compliant Indian PII de-identification across Aadhaar, PAN and UPI using deterministic synthetic tokens and k-anonymity remediation.</li>
+    <li><b>Econometric and PII systems.</b> Built <i>CreditAudit-India</i>, evaluating algorithmic credit fairness on India's NSSO 77th Round survey data with a two-stage Heckman model, IBM AIF360 adversarial debiasing, SHAP explainability. Also <i>PrivacySutra</i>, B2B middleware de-identifying Indian PII across Aadhaar, PAN, UPI under the DPDP Act, using deterministic synthetic tokens and k-anonymity remediation.</li>
   </ul>
 </div>
 

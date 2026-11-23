@@ -12,12 +12,12 @@
 <p class="contact">Mumbai, India <span>·</span> aakash.sangani2410@gmail.com <span>·</span> linkedin.com/in/aakash-sangani-3149a11a7 <span>·</span> github.com/aakash2410 <span>·</span> aakash2410.github.io</p>
 
 <h2>Summary</h2>
-<p class="summary">Data scientist, 3+ years across pharma analytics, fintech experimentation and AI governance. Builds and evaluates ML and LLM systems: edge inference, retrieval, Bayesian inference, fairness audits.</p>
+<p class="summary">Data scientist, 3+ years across pharma analytics, fintech experimentation, AI governance. Builds and evaluates ML and LLM systems.</p>
 
 <h2>Technical Skills</h2>
-<p class="kv"><b>ML and LLM:</b> RAG, agentic AI, LLM evaluation and red-teaming, MCP servers, Bayesian inverse RL, LSTM, XGBoost, SHAP, AIF360, scikit-learn, TensorFlow</p>
+<p class="kv"><b>ML and LLM:</b> RAG, agentic AI, LLM evaluation and red-teaming, MCP servers, Bayesian inverse RL, XGBoost, SHAP, AIF360, scikit-learn, TensorFlow</p>
 <p class="kv"><b>Edge and inference:</b> INT8 quantisation, ONNX, parallel batched inference, sentence-transformers, vector search, ASR / MT / TTS pipelines</p>
-<p class="kv"><b>Data and infrastructure:</b> Python, SQL, pandas, NumPy, PostgreSQL, Apache Spark, A/B testing, AWS, Docker, Ansible, CI/CD gates, SARIF</p> <p class="kv"><b>Governance:</b> EU AI Act, NIST AI RMF, ISO 42001, GDPR/DPDP, HIPAA, OWASP ASI, MITRE ATLAS</p>
+<p class="kv"><b>Data and infrastructure:</b> Python, SQL, pandas, NumPy, PostgreSQL, Apache Spark, A/B testing, AWS, Docker, CI/CD gates, SARIF</p> <p class="kv"><b>Governance:</b> EU AI Act, NIST AI RMF, ISO 42001, GDPR/DPDP, HIPAA, OWASP ASI, MITRE ATLAS</p>
 
 <h2>Experience</h2>
 
@@ -25,9 +25,9 @@
   <div class="row"><span class="role">AI Consultant</span><span class="meta">Feb 2026 – present</span></div>
   <div class="sub"><span class="org">Kalpa Impact</span><span>Mumbai</span></div>
   <ul>
-    <li>Designed the inference pipeline and owned the benchmarking for <b>Suno Sutra</b>, the open-source offline AI device from Digital India Bhashini (MeitY) and Current AI: batching and scheduling tradeoffs across three models under a hard RAM ceiling cut latency to first audio from ~8s to 2–3s and peak memory by 40%, alongside the team’s INT8/ONNX conversion.</li>
-    <li>Built and packaged <b>The Specialist</b>, a grounded offline retrieval module for that device: multilingual-e5-small embeddings with a deterministic TF-IDF fallback, two refusal gates, and a source citation on every answer.</li>
-    <li>Designed the evaluation framework for the <b>VYOMA Innovation Challenge</b> (₹80 lakh, Bhashini × Current AI × Kalpa Impact): jury rubric, judging matrix and scoring thresholds. Verified edge-AI claims submitted to the Gates Foundation; wrote a section of <i>AGI Governance</i> with the Principal Scientific Adviser's Office on AI incident reporting.</li>
+    <li>Designed the inference pipeline and owned the benchmarking for <b>Suno Sutra</b>, the offline AI device from Digital India Bhashini (MeitY) and Current AI: batching and scheduling tradeoffs across three models under a hard RAM ceiling cut latency to first audio from ~8s to 2–3s, and peak memory by 40%.</li>
+    <li>Built <b>Doosri Awaaz</b>, a grounded offline retrieval module for it: multilingual-e5-small embeddings with a deterministic TF-IDF fallback, two refusal gates, a citation on every answer.</li>
+    <li>Co-designed the jury rubric and scoring thresholds for the ₹80 lakh <b>VYOMA Innovation Challenge</b>.</li>
   </ul>
 </div>
 
@@ -35,8 +35,8 @@
   <div class="row"><span class="role">Business Technology Solutions Associate → Senior Associate</span><span class="meta">Sep 2023 – Jan 2026</span></div>
   <div class="sub"><span class="org">ZS Associates</span><span>Pune</span></div>
   <ul>
-    <li>Launched an agentic AI analytics product for natural-language querying of sales-performance metrics.</li>
-    <li>Owned incentive-compensation product logic for a Fortune 100 pharma client at 100% accuracy. Led a team of 4; top 1% performer firm-wide, promoted to Senior Associate within 8–10 months.</li>
+    <li>Launched an <b>agentic NL-to-SQL analytics product</b> for commercial sales metrics, replacing conventional sales-intelligence reporting: deterministic SQL validation and self-correction loops against query hallucinations.</li>
+    <li>Owned the <b>incentive-compensation product logic</b> for a Fortune 100 pharma client: <b>500–800+ representatives</b>, an incentive pool of roughly <b>$20M</b>, optimised for revenue per dollar paid out. Ran at 100% production accuracy on automated Python and SQL pipelines with fuzzy-logic optimisation models. Led a 4-person pod. Top 1% firm-wide, promoted to Senior Associate within 8–10 months.</li>
   </ul>
 </div>
 
@@ -44,7 +44,7 @@
   <div class="row"><span class="role">Product Analyst Intern</span><span class="meta">Jul 2022 – Feb 2023</span></div>
   <div class="sub"><span class="org">Bright Money</span><span>Bangalore</span></div>
   <ul>
-    <li>Built A/B testing infrastructure and SQL dashboards; launched a referral programme that saved $120K in customer-acquisition cost over 5 months.</li>
+    <li>Built the A/B testing infrastructure and SQL dashboards. A referral programme saved the company $120K in acquisition cost over 5 months.</li>
   </ul>
 </div>
 
@@ -53,22 +53,22 @@
 <div class="entry">
   <div class="row"><span class="role">Inverse-Objective Regulator</span><span class="repo">github.com/aakash2410/Inverse-Objective-Regulator</span></div>
   <ul class="tight">
-    <li>Black-box auditor that infers a deployed agent's revealed objective from its tool-call traces via Bayesian inverse RL and scores divergence from the declared purpose, emitting JSON and SARIF mapped to the EU AI Act, OWASP, MITRE ATLAS and NIST AI RMF.</li>
-    <li>Open 8-agent benchmark of agentic failure modes. A deterministic cross-encoder critic ranked the planted objective top-2 on every seed for 6 of 8 agents (mean r = 0.55), deterministically and with no API cost, against a frontier LLM-as-judge spanning 0.08–0.43 across agents. Sole author of the paper draft, not yet on arXiv.</li>
+    <li>Black-box auditor that infers a deployed agent's revealed objective from its tool-call traces via Bayesian inverse RL and scores divergence from the declared purpose, emitting SARIF mapped to the EU AI Act, OWASP and NIST AI RMF.</li>
+    <li>Open 8-agent benchmark of agentic failure modes. A deterministic cross-encoder critic ranked the planted objective top-2 on every seed for 6 of 8 agents (mean r = 0.55) at no API cost, against a frontier LLM-as-judge spanning 0.08–0.43. Sole author of the paper draft, not yet on arXiv.</li>
   </ul>
 </div>
 
 <div class="entry">
   <div class="row"><span class="role">rag-compliance-auditor</span><span class="repo">github.com/aakash2410/MCP_RAG_Compliance</span></div>
   <ul class="tight">
-    <li>Sole-authored package on PyPI. MCP server auditing RAG pipelines against the EU AI Act, GDPR/DPDP, HIPAA, SEBI/RBI and NIST AI RMF across 7 dimensions; 8 MCP tools, RS256-signed audit reports, runs as a CI gate with SARIF.</li>
+    <li>Sole-authored package on PyPI. MCP server auditing RAG pipelines against the EU AI Act, GDPR/DPDP, HIPAA, SEBI/RBI and NIST AI RMF across 7 dimensions: 8 MCP tools, RS256-signed reports, a CI gate through SARIF.</li>
   </ul>
 </div>
 
 <p class="kv"><b>Open source:</b> merged contributor to mozilla.ai's any-llm (github.com/mozilla-ai/any-llm).</p>
 
 <h2>Education and Publication</h2>
-<p class="kv"><b>B.Tech, Information Technology</b>, D. J. Sanghvi College of Engineering, University of Mumbai, 2019–2023. CGPA 8.90 / 10, full merit scholarship. Book chapter: Sangani, A., Doshi, P., &amp; Sawant, V. "Unusual Social Media Behavior Detection Using Distributed Data Stream Mining," Auerbach (CRC Press), 2022–23.</p>
+<p class="kv"><b>B.Tech, Information Technology</b>, D. J. Sanghvi College of Engineering, University of Mumbai, 2019–2023. CGPA 8.90 / 10, full merit scholarship. Book chapter: Sangani, A., Doshi, P., &amp; Sawant, V. "Unusual Social Media Behavior Detection Using Distributed Data Stream Mining," CRC Press, 2022–23.</p>
 
 </body>
 </html>
