@@ -38,10 +38,6 @@ Alliance, and Co-Develop.
   prospective requests for proposals daily.
 - Top-10 finalist out of roughly 900 teams in ShikshaNext's AI for Foundational
   Learning challenge, 2026.
-- Co-designed the technical jury rubric, use-case judging matrix and scoring
-  thresholds for the VYOMA Innovation Challenge (INR 80 lakh prize pool, run by
-  Digital India Bhashini, Current AI and Kalpa Impact), through to the finale at
-  IIIT-Delhi.
 - Wrote the reference architecture for AI-enabled coordinated care over
   ABDM-connected health systems.
 - Built an internal RFP crawler with a scoring model ranking incoming
